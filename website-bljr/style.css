@@ -1,0 +1,109 @@
+/* bintang artinya keseluruhan html dikasi wraping semua*/
+*,html{
+    margin: 0;
+    padding: 0;
+}
+.container{
+
+/* vh itu vertical height ngikutin dmn kmu buka */
+}
+.navbar-container{
+    background-color: rgb(173, 176, 121);
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar-ul{
+
+    /* background-color: salmon; */
+    /* flex biar navbar nya menyamping */
+    display: flex;
+    /* biar navbar nya ditengah(kanan kiri) */
+    justify-content: center;
+    /* biar navbar nya ditengah(atas bawah) kalo mau ini harus pake height 
+    karena dia gatau ngambil center nya dari ukuran berapa */
+    align-items: center;
+    height: 100px;
+
+}
+.navbar-list{
+    background-color: rgb(236, 237, 216);
+    border-radius: 70px;
+    /* jarak kotak ke isi */
+    padding: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    /* jarak antar kotak */
+    margin: 5px;
+    list-style-type: none;
+}
+.navbar-list:hover{
+    background-color: rgb(90, 73, 51);
+    transition: 0.5s ease-in-out;
+    /* dalam set detik akan transisi */
+    transition-delay: .1s;
+}
+
+.a-nav{
+color:  rgb(173, 176, 121);;
+/* untuk hilangin underline */
+text-decoration: none;   
+}
+
+.gmbr{
+    justify-content: center;
+}
+
+.gmbr-container{
+    height: 80vh;
+background-color: rgb(236, 237, 216);
+display: flex;
+justify-content: center;
+align-items: center;
+
+
+}
+.konten{
+width: 30%;
+height: 30%;
+}
+.footer-container{
+    height: 10vh;
+    background-color: rgb(173, 176, 121);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer-text{
+    font-size: 20px;
+    font-weight: bold;
+}
+.a-gmbr{
+    width: 720px;
+    height: 480px;
+    background-color: rgb(236, 237, 216);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 20px;
+    box-shadow: -1px 0px 50px 17px rgba(194,194,179,0.45);
+-webkit-box-shadow: -1px 0px 50px 17px rgba(194,194,179,0.45);
+-moz-box-shadow: -1px 0px 50px 17px rgba(194,194,179,0.45);
+
+}
+.tulisan{
+    text-decoration: none;
+    color: rgb(106, 123, 12);
+    font-size: 30px;
+    font-weight: bold;
+    padding: 20px;
+}
+.tulisan:hover{
+    color: rgb(68, 83, 30);
+    transition: 0.5s ease-in-out;
+    transition-delay: .1s;
+}
